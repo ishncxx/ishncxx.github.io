@@ -1,0 +1,9 @@
+[
+  { "category": "machine", "item": "HP Pavilion Gaming 15", "specs": "15-ec1xxx laptop" },
+  { "category": "cpu", "item": "AMD Ryzen 5 4600H", "specs": "6 cores, 12 threads, up to 4.0 GHz" },
+  { "category": "gpu", "item": "NVIDIA GeForce GTX 1650 Mobile", "specs": "plus Radeon Vega integrated graphics" },
+  { "category": "memory", "item": "16 GB RAM", "specs": "with zram swap" },
+  { "category": "storage", "item": "WD PC SN730 NVMe", "specs": "512 GB, btrfs" },
+  { "category": "display", "item": "15.6\" built-in panel", "specs": "1920×1080" },
+  { "category": "os", "item": "Omarchy", "specs": "Arch Linux + Hyprland" }
+]
