@@ -2,9 +2,11 @@ name: Deploy
 on:
   push:
     branches: [main, master]
+  schedule:
+    - cron: '30 0 * * *' # daily, 06:00 IST
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 concurrency:
@@ -23,6 +25,17 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: node scripts/fetch-steam.js
+        env:
+          STEAM_API_KEY: ${{ secrets.STEAM_API_KEY }}
+          STEAM_ID: ${{ secrets.STEAM_ID }}
+      - name: Save Steam data
+        run: |
+          git diff --quiet src/data/steam.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Steam data" src/data/steam.json
+          git push || echo "::warning::could not save Steam data"
       - run: npm run build
       - uses: actions/upload-pages-artifact@v5
         with:

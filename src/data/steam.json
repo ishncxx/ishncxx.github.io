@@ -1,0 +1,147 @@
+{
+  "updated": "2026-12-23T12:39:15.528Z",
+  "count": 27,
+  "totalHours": 233,
+  "games": [
+    {
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "hours": 4.6,
+      "recentHours": 4.6,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
+    },
+    {
+      "appid": 1113000,
+      "name": "Persona 4 Golden",
+      "hours": 2.1,
+      "recentHours": 1.2,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg?t=1763530422"
+    },
+    {
+      "appid": 1687950,
+      "name": "Persona 5 Royal",
+      "hours": 122.3,
+      "recentHours": 1.1,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1783356822"
+    },
+    {
+      "appid": 413150,
+      "name": "Stardew Valley",
+      "hours": 0.8,
+      "recentHours": 0.8,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168"
+    },
+    {
+      "appid": 4150720,
+      "name": "Drunken Goddess Reflux",
+      "hours": 0.3,
+      "recentHours": 0.3,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596"
+    },
+    {
+      "appid": 367520,
+      "name": "Hollow Knight",
+      "hours": 83.7,
+      "recentHours": 0.1,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684"
+    },
+    {
+      "appid": 2281730,
+      "name": "Combat Master",
+      "hours": 9.7,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2281730/da2e159469ce4cfef4c74da3ca9e48a08e27bae5/header.jpg?t=1761428433"
+    },
+    {
+      "appid": 730,
+      "name": "Counter-Strike 2",
+      "hours": 7.9,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556"
+    },
+    {
+      "appid": 70,
+      "name": "Half-Life",
+      "hours": 0.8,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/70/header.jpg?t=1745368462"
+    },
+    {
+      "appid": 391540,
+      "name": "Undertale",
+      "hours": 0.6,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115"
+    },
+    {
+      "appid": 714010,
+      "name": "Aimlabs",
+      "hours": 0.3,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1796842117"
+    },
+    {
+      "appid": 10,
+      "name": "Counter-Strike",
+      "hours": 0.3,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/header.jpg?t=1745368572"
+    },
+    {
+      "appid": 698780,
+      "name": "Doki Doki Literature Club",
+      "hours": 0.1,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698780/header.jpg?t=1681943582"
+    },
+    {
+      "appid": 320,
+      "name": "Half-Life 2: Deathmatch",
+      "hours": 0.1,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/320/header.jpg?t=1749481506"
+    },
+    {
+      "appid": 20,
+      "name": "Team Fortress Classic",
+      "hours": 0,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20/header.jpg?t=1745368565"
+    },
+    {
+      "appid": 50,
+      "name": "Half-Life: Opposing Force",
+      "hours": 0,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/50/header.jpg?t=1745368539"
+    },
+    {
+      "appid": 80,
+      "name": "Counter-Strike: Condition Zero",
+      "hours": 0,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80/header.jpg?t=1745368574"
+    },
+    {
+      "appid": 100,
+      "name": "Counter-Strike: Condition Zero Deleted Scenes",
+      "hours": 0,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80/header.jpg?t=1745368574"
+    },
+    {
+      "appid": 130,
+      "name": "Half-Life: Blue Shift",
+      "hours": 0,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/130/header.jpg?t=1745368541"
+    },
+    {
+      "appid": 220,
+      "name": "Half-Life 2",
+      "hours": 0,
+      "recentHours": 0,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/header.jpg?t=1745368545"
+    }
+  ]
+}

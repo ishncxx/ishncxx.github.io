@@ -59,6 +59,9 @@ export function initWorkspaces() {
   window.addEventListener('hashchange', show)
   window.addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey || e.target.matches('input, textarea')) return
+    // W and S scroll the open workspace
+    const scroll = { KeyW: -1, KeyS: 1 }[e.code]
+    if (scroll) sections[current].scrollBy({ top: scroll * 120, behavior: still.matches ? 'auto' : 'smooth' })
     const section = sections[Number(e.key) - 1]
     if (section) location.hash = section.id
   })

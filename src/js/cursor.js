@@ -37,7 +37,7 @@ export function initCursor() {
     pos.y += (mouse.y - pos.y) * ease
     gsap.set(dot, { x: pos.x, y: pos.y })
     // checked every frame so it stays right when a workspace slides underneath
-    const target = document.elementFromPoint(mouse.x, mouse.y)?.closest('a, button')
+    const target = document.elementFromPoint(mouse.x, mouse.y)?.closest('a:not(.game), button')
     dot.classList.toggle('big', Boolean(target))
     dot.classList.toggle('small', Boolean(target?.closest('.bar')))
   })

@@ -1,9 +1,15 @@
 [
-  { "category": "machine", "item": "HP Pavilion Gaming 15", "specs": "15-ec1xxx laptop" },
-  { "category": "cpu", "item": "AMD Ryzen 5 4600H", "specs": "6 cores, 12 threads, up to 4.0 GHz" },
-  { "category": "gpu", "item": "NVIDIA GeForce GTX 1650 Mobile", "specs": "plus Radeon Vega integrated graphics" },
-  { "category": "memory", "item": "16 GB RAM", "specs": "with zram swap" },
-  { "category": "storage", "item": "WD PC SN730 NVMe", "specs": "512 GB, btrfs" },
-  { "category": "display", "item": "15.6\" built-in panel", "specs": "1920×1080" },
-  { "category": "os", "item": "Omarchy", "specs": "Arch Linux + Hyprland" }
+  { "category": "machine", "item": "HP Pavilion Gaming Laptop 15-ec1xxx", "specs": "product no. 300J3PA#ACJ · board HP 87B1" },
+  { "category": "firmware", "item": "AMI UEFI F.25", "specs": "dated 18 Aug 2021" },
+  { "category": "cpu", "item": "AMD Ryzen 5 4600H", "specs": "Zen 2 · 6 cores, 12 threads · 1.4–4.0 GHz · 8 MB L3" },
+  { "category": "gpu", "item": "NVIDIA GeForce GTX 1650 Mobile", "specs": "TU117M · driver 620.85.02" },
+  { "category": "igpu", "item": "AMD Radeon Vega (Renoir)", "specs": "amdgpu · drives the built-in screen" },
+  { "category": "memory", "item": "16 GB RAM", "specs": "7.49 GiB zram swap" },
+  { "category": "storage", "item": "WD PC SN730 NVMe, 512 GB", "specs": "model SDBPNTY-512G-1006 · btrfs · 2 GB /boot" },
+  { "category": "display", "item": "BOE 15.6\" panel", "specs": "1920×1080 · 142 dpi" },
+  { "category": "battery", "item": "39.5 Wh Li-ion", "specs": "355 cycles as of Dec 2026" },
+  { "category": "wifi", "item": "Realtek RTL8822CE", "specs": "802.11ac · driver rtw88_8822ce · Bluetooth 5.1" },
+  { "category": "ethernet", "item": "Realtek RTL8111/8168", "specs": "gigabit · driver r8169" },
+  { "category": "camera", "item": "HP TrueVision HD", "specs": "uvcvideo" },
+  { "category": "os", "item": "Omarchy", "specs": "kernel 7.3.10 · Hyprland · PipeWire · foot · bash" }
 ]
