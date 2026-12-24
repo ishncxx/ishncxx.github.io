@@ -83,3 +83,6 @@ section p.synced { font: .8rem var(--mono); }
 @media (prefers-reduced-motion: reduce) { .game, .game img { transition: none; } }
 .game img.logo { inset: auto auto 1.5rem 1.5rem; width: auto; height: auto; max-width: 45%; max-height: 40%; object-fit: contain; z-index: 3; opacity: 0; filter: drop-shadow(0 2px 10px #000c); }
 .game.on img.logo { opacity: 1; }
+.quote { border-left: 2px solid var(--pop); padding-left: 1rem; }
+.quote p { white-space: pre-line; }
+.quote cite { font: .8rem var(--mono); color: var(--accent); }

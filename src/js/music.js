@@ -1,4 +1,5 @@
 import tracks from '../data/music.json'
+import quote from '../data/quote.json'
 
 const make = (tag, className, text = '') => Object.assign(document.createElement(tag), { className, textContent: text })
 
@@ -50,5 +51,10 @@ export function initMusic() {
     filters.append(button)
   }
   search.addEventListener('input', update)
+  if (quote.text) {
+    const block = make('blockquote', 'quote')
+    block.append(make('p', '', quote.text), make('cite', '', quote.source))
+    section.append(block)
+  }
   section.append(search, filters, grid)
 }
