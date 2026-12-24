@@ -31,13 +31,13 @@ section p { color: var(--accent); max-width: 60ch; }
 .magnetic:hover { border-color: var(--pop); }
 .magnetic:focus-visible { outline: 2px solid var(--pop); outline-offset: 4px; }
 .has-cursor, .has-cursor * { cursor: none !important; }
-.cursor { position: fixed; top: 0; left: 0; z-index: 20; pointer-events: none; opacity: 0; }
+.cursor { will-change: transform; position: fixed; top: 0; left: 0; z-index: 20; pointer-events: none; opacity: 0; }
 .cursor::after { content: ""; position: absolute; width: 12px; height: 12px; border-radius: 50%; background: var(--pop); translate: -50% -50%; transition: width .3s, height .3s; }
 .cursor.big { mix-blend-mode: difference; }
 .cursor.big::after { width: 76px; height: 76px; }
 .cursor.big.small::after { width: 34px; height: 34px; }
 .has-cursor .cursor { opacity: 1; }
-.point { position: fixed; top: -3px; left: -3px; width: 6px; height: 6px; border-radius: 50%; background: #fff; z-index: 21; pointer-events: none; opacity: 0; }
+.point { position: fixed; top: -3px; left: -3px; will-change: transform; width: 6px; height: 6px; border-radius: 50%; background: #fff; z-index: 21; pointer-events: none; opacity: 0; }
 .has-cursor .point { opacity: 1; }
 section p.lead { color: var(--fg); font-size: clamp(1.2rem, 2.5vw, 1.7rem); max-width: 34ch; }
 .specs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); column-gap: 3rem; }

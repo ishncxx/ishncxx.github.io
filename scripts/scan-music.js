@@ -33,7 +33,7 @@ for (const file of files) {
     const picture = common.picture?.[0]
     if (picture) {
       const name = createHash('sha1').update(picture.data).digest('hex').slice(0, 12) + '.webp'
-      await sharp(picture.data).resize(300, 300, { fit: 'cover' }).webp({ quality: 78 }).toFile(path.join(covers, name))
+      await sharp(picture.data).resize(224, 224, { fit: 'cover' }).webp({ quality: 75 }).toFile(path.join(covers, name))
       used.add(name)
       cover = `/covers/${name}`
     }

@@ -1,0 +1,24 @@
+:root { --pop: var(--raw, #de6145); }
+:root[data-theme="light"] { --bg: #eceded; --deep: #dcdedf; --fg: #1b1f22; --accent: #52595e; --select: #c4c9cc; --pop: color-mix(in srgb, var(--raw, #de6145) 65%, black); color-scheme: light; }
+.bar { position: relative; z-index: 15; }
+.bar-left, .bar-mid, .bar-right { display: flex; align-items: center; gap: .6rem; }
+.bar-right { justify-content: flex-end; }
+.drop { position: relative; }
+.bar button { font: inherit; color: var(--fg); background: none; border: 0; border-radius: 4px; padding: .2rem .45rem; }
+.bar button:hover, .drop.open > button { background: var(--select); }
+.bar button:focus-visible, .panel a:focus-visible { outline: 2px solid var(--pop); }
+.panel { position: absolute; top: calc(100% + .45rem); display: flex; flex-direction: column; gap: .15rem; width: 15rem; max-height: calc(100dvh - 4rem); overflow-y: auto; padding: .8rem; background: var(--deep); border: 1px solid var(--select); border-radius: 12px; opacity: 0; visibility: hidden; translate: 0 -.5rem; transition: .18s; }
+.panel::-webkit-scrollbar { width: 6px; }
+.drop.open > .panel { opacity: 1; visibility: visible; translate: 0; }
+.left > .panel { left: 0; }
+.middle > .panel { left: 50%; margin-left: -7.5rem; }
+.panel small { color: var(--pop); padding: .4rem .45rem .1rem; }
+.bar .panel a, .bar .panel button { display: block; width: 100%; height: auto; text-align: left; padding: .2rem .45rem; color: var(--fg); text-decoration: none; }
+.bar .panel a:hover { background: var(--select); }
+.panel p { padding: 0 .45rem; color: var(--accent); font: .8rem/1.7 var(--mono); }
+.panel strong { font-size: 1.8rem; padding: 0 .45rem; }
+.point { background: var(--fg); }
+:root[data-theme="light"] .cursor.big { mix-blend-mode: multiply; }
+:root[data-theme="light"] .cursor.big::after { opacity: .45; }
+@media (max-width: 600px) { .bar { grid-template-columns: 1fr auto auto; gap: .3rem; } .bar .scroll { display: none; } .bar-left, .bar-mid { gap: .2rem; } .middle > .panel { left: auto; right: -3rem; margin: 0; } }
+@media (prefers-reduced-motion: reduce) { .panel { transition: none; } }

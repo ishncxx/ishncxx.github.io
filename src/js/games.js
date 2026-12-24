@@ -25,6 +25,7 @@ export function initGames() {
     selected?.classList.remove('on')
     selected = card
     card.classList.add('on')
+    card.openArt?.()
     title.textContent = game.name
     meta.textContent = [
       picked.has(game.appid) && 'favorite',
@@ -44,7 +45,7 @@ export function initGames() {
     card.append(make('span', '', game.name))
     // each image tries its addresses in order, sharpest first
     const picture = (kind, sources, onFallback) => {
-      const img = Object.assign(make('img', kind), { alt: '', loading: 'lazy' })
+      const img = Object.assign(make('img', kind), { alt: '', decoding: 'async', loading: kind === 'tall' ? 'lazy' : 'eager' })
       img.onerror = () => {
         onFallback?.()
         if (sources.length) img.src = sources.shift()
@@ -55,10 +56,14 @@ export function initGames() {
       return img
     }
     picture('tall', [`${art}/library_600x900_2x.jpg`, `${art}/library_600x900.jpg`])
-    let logo
-    // the smaller fallback art has its own title, so the separate logo goes
-    picture('wide', [`${art}/library_hero.jpg`, `${art}/capsule_616x353.jpg`, game.header || `${art}/header.jpg`], () => logo?.remove())
-    logo = picture('logo', [`${art}/logo.png`])
+    // the big banner and logo are only fetched once a card is opened
+    card.openArt = () => {
+      card.openArt = null
+      let logo
+      // the smaller fallback art has its own title, so the separate logo goes
+      picture('wide', [`${art}/library_hero.jpg`, `${art}/capsule_616x353.jpg`, game.header || `${art}/header.jpg`], () => logo?.remove())
+      logo = picture('logo', [`${art}/logo.png`])
+    }
     let ready = false // on touch, the first tap selects and the second opens
     card.addEventListener('pointerdown', () => { ready = selected === card })
     card.addEventListener('click', (e) => {
@@ -78,7 +83,7 @@ export function initGames() {
   }, { passive: false })
 
   window.addEventListener('keydown', (e) => {
-    const step = { ArrowRight: 1, ArrowLeft: -1, KeyD: 1, KeyA: -1 }[e.code]
+    const step = { ArrowRight: 1, ArrowLeft: -1, KeyS: 1, KeyW: -1 }[e.code]
     if (!step || section.inert || e.ctrlKey || e.metaKey || e.altKey) return
     const i = Math.max(0, Math.min(cards.length - 1, cards.indexOf(selected) + step))
     cards[i].focus({ preventScroll: true })

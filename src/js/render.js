@@ -1,3 +1,4 @@
+import '../keys.css'
 import about from '../data/about.json'
 import setup from '../data/setup.json'
 import socials from '../data/socials.json'
@@ -17,6 +18,10 @@ function fill(id, ...nodes) {
 }
 
 export function renderContent() {
+  const keys = el('div', 'wasd', ...['W', 'A', 'S', 'D'].map((k) => el('kbd', '', k)), el('small', '', 'to navigate'))
+  keys.setAttribute('aria-hidden', 'true')
+  document.getElementById('home').append(keys)
+
   fill('about', ...about.map((line) => el('p', 'lead', line)))
 
   fill('setup', el('dl', 'specs', ...setup.map((row) =>

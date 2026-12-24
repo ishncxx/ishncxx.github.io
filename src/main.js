@@ -1,4 +1,7 @@
 import './style.css'
+import './revamp.css'
+import { initPanel } from './js/panel.js'
+import { initFx } from './js/fx.js'
 import { initBar } from './js/bar.js'
 import { initWorkspaces } from './js/workspaces.js'
 import { initCursor } from './js/cursor.js'
@@ -12,5 +15,7 @@ initMusic()
 initGames()
 initBar()
 initWorkspaces()
+initPanel()
 initCursor()
 initMagnetic()
+initFx()

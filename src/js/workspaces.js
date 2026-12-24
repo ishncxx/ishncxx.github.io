@@ -59,10 +59,12 @@ export function initWorkspaces() {
   window.addEventListener('hashchange', show)
   window.addEventListener('keydown', (e) => {
     if (e.ctrlKey || e.metaKey || e.altKey || e.target.matches('input, textarea')) return
-    // W and S scroll the open workspace
+    // W and S scroll the open workspace (on games they move the shelf instead)
     const scroll = { KeyW: -1, KeyS: 1 }[e.code]
-    if (scroll) sections[current].scrollBy({ top: scroll * 120, behavior: still.matches ? 'auto' : 'smooth' })
-    const section = sections[Number(e.key) - 1]
+    if (scroll && sections[current].id !== 'games') sections[current].scrollBy({ top: scroll * 120, behavior: still.matches ? 'auto' : 'smooth' })
+    // A and D step between workspaces
+    const step = { KeyA: -1, KeyD: 1 }[e.code]
+    const section = step ? sections[current + step] : sections[Number(e.key) - 1]
     if (section) location.hash = section.id
   })
   show()

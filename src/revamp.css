@@ -1,0 +1,36 @@
+.bar a[aria-current] { background: var(--pop); }
+section h2 { align-self: flex-start; font: 700 .95rem var(--mono); letter-spacing: 0; color: var(--pop); border: 1px solid color-mix(in srgb, var(--pop) 40%, transparent); border-radius: 99px; padding: .25rem .9rem; }
+h1 .name { color: var(--pop); }
+.specs { gap: .75rem; }
+.specs > div, .pick { background: color-mix(in srgb, var(--fg) 4%, transparent); border: 1px solid var(--select); border-radius: 16px; }
+.specs > div { padding: 1rem 1.2rem; transition: border-color .2s, translate .2s; }
+.specs > div:hover { border-color: var(--pop); translate: 0 -3px; }
+.pick { display: flex; align-items: center; gap: 1.25rem; padding: 1rem; align-self: flex-start; max-width: 100%; }
+.pick img { width: 7rem; height: 7rem; border-radius: 50%; border: 3px solid var(--pop); }
+.pick div { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.pick small, .pick button { font: .75rem var(--mono); color: var(--pop); }
+.pick strong { font-size: 1.3rem; }
+.pick button { margin-top: .5rem; background: none; border: 1px solid var(--select); border-radius: 99px; padding: .3rem .8rem; }
+.track { border-radius: 99px; transition: background .2s, translate .2s; }
+.track .thumb { border-radius: 50%; transition: rotate .5s; }
+.track:hover { background: color-mix(in srgb, var(--pop) 16%, transparent); translate: .5rem 0; }
+.track:hover .thumb { rotate: 90deg; }
+.magnetic:hover { background: color-mix(in srgb, var(--pop) 14%, transparent); }
+main section, .game { contain: layout paint; }
+.shapes { position: fixed; inset: 2.5rem 0 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.shapes i { position: absolute; aspect-ratio: 1; background: var(--pop); opacity: .16; animation: float ease-in-out infinite; }
+.shapes .circle { border-radius: 50%; }
+.shapes .square { border-radius: 12%; }
+.shapes .triangle { clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+.shapes .bar { aspect-ratio: 6; border-radius: 99px; }
+.shapes .float { animation-name: float; }
+.shapes .spin { animation-name: spin; animation-timing-function: linear; }
+.shapes .sway { animation-name: sway; }
+.shapes .pulse { animation-name: pulse; }
+.shapes.still i { animation: none; }
+@keyframes float { 50% { transform: translateY(-1.5rem); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes sway { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(14deg) translateX(1rem); } }
+@keyframes pulse { 50% { transform: scale(1.35); } }
+@media (max-width: 600px) { .shapes { opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { .shapes i { animation: none; } .track, .specs > div { transition: none; } }
