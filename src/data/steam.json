@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:15:16.799Z",
+  "updated": "2026-12-29T07:35:24.671Z",
   "count": 27,
   "totalHours": 235,
   "games": [
@@ -25,18 +25,18 @@
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg?t=1798069870"
     },
     {
-      "appid": 1687950,
-      "name": "Persona 5 Royal",
-      "hours": 122.3,
-      "recentHours": 1.1,
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1798062976"
-    },
-    {
       "appid": 413150,
       "name": "Stardew Valley",
       "hours": 0.8,
       "recentHours": 0.8,
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168"
+    },
+    {
+      "appid": 1687950,
+      "name": "Persona 5 Royal",
+      "hours": 122.3,
+      "recentHours": 0.5,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1798062976"
     },
     {
       "appid": 367520,
