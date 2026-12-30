@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:35:24.671Z",
+  "updated": "2026-12-30T07:03:12.178Z",
   "count": 27,
   "totalHours": 235,
   "games": [
@@ -11,18 +11,18 @@
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4150720/7d4ab50bd6073a912094cb2b17d0617415e002d3/header.jpg?t=1797536596"
     },
     {
-      "appid": 1030300,
-      "name": "Hollow Knight: Silksong",
-      "hours": 4.8,
-      "recentHours": 1.5,
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
-    },
-    {
       "appid": 1113000,
       "name": "Persona 4 Golden",
       "hours": 2.1,
       "recentHours": 1.2,
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg?t=1798069870"
+    },
+    {
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "hours": 4.8,
+      "recentHours": 0.9,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
     },
     {
       "appid": 413150,
