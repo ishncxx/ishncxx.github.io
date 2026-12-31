@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:03:12.178Z",
+  "updated": "2026-12-31T07:06:44.618Z",
   "count": 27,
   "totalHours": 235,
   "games": [
@@ -18,13 +18,6 @@
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1113000/header.jpg?t=1798069870"
     },
     {
-      "appid": 1030300,
-      "name": "Hollow Knight: Silksong",
-      "hours": 4.8,
-      "recentHours": 0.9,
-      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
-    },
-    {
       "appid": 413150,
       "name": "Stardew Valley",
       "hours": 0.8,
@@ -32,10 +25,17 @@
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168"
     },
     {
+      "appid": 1030300,
+      "name": "Hollow Knight: Silksong",
+      "hours": 4.8,
+      "recentHours": 0.7,
+      "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238"
+    },
+    {
       "appid": 1687950,
       "name": "Persona 5 Royal",
       "hours": 122.3,
-      "recentHours": 0.5,
+      "recentHours": 0.2,
       "header": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/header.jpg?t=1798062976"
     },
     {
